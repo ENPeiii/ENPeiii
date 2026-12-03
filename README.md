@@ -51,9 +51,3 @@
 
 ---
 
-### 📫 Connect with me
-
-<div>
-  <!-- <a href="https://your-blog-url.com" target="blank"><img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" /></a> -->
-  <a href="mailto:labibi.lg@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</div>
